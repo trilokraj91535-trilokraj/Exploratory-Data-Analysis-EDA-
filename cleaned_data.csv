@@ -1,0 +1,26 @@
+Slide Number,Slide Title,Key Content
+1,Title Slide,Data Analytics - Project 2 - Industrial Training Kit - Batch 2026 - Powered by DecodeLabs
+2,Welcome to the Team,"Project 2 is the discovery phase: Exploratory Data Analysis (EDA). Goal: uncover hidden patterns, trends, and outliers. Transform raw data into meaningful insights."
+3,Guidelines - Qualification Criteria,Complete Project 2 to unlock other projects next week. All projects must be verified for quality. Project 2 is mandatory for every intern's professional development.
+4,Project 2 Overview,"Goal: Analyze a dataset to understand patterns, trends, and distributions. Requirements: Calculate basic stats (mean, median, count), identify trends and outliers, summarize key observations. Skills: Data analysis, descriptive statistics, analytical thinking."
+5,Section Header,The Forensic Architecture of Exploratory Data Analysis - Diagnostic Frameworks for Enterprise Intelligence
+6,A Dataset is a Repository of Digital Evidence,"Raw data issues include: missing data, invalid formats, misaligned rows, data corruption. Diagnosis metrics: Total Valid Records 82%, Missing Values 12%, Format Errors 6%, Data Completeness 88%, Temporal Consistency 94%."
+7,The IPO Framework,"Input: Raw/Sanitized Data (CSVs, Excel). Process: Mathematical transformations and statistical logic. Output: Actionable insights, summary reports, and decision support."
+8,The Geometry of Distribution,Univariate analysis studies one variable's center of gravity. Two shapes: Symmetrical Distribution and Skewed Distribution. Critical question: What is the shape of the evidence?
+9,Mean vs. Median,Median (The Middle): Robust against anomalies; use for skewed data like salaries or house prices. Mean (The Average): Sensitive to outliers; use only for symmetrical data.
+10,The Five-Number Summary,"Components: Minimum (floor), Q1 (25th percentile), Median (50th percentile / center), Q3 (75th percentile), Maximum (ceiling). Python tip: df['column'].describe()"
+11,Unmasking Outliers - Noise vs. Signal,"Noise (Error): Data entry mistakes/typos - Action: Clean/Remove. Signal (Insight): Fraud, VIP customers, rare events - Action: Investigate."
+12,The Boxplot,IQR = Middle 50% of data. Whiskers = Expected range. Points beyond whiskers = Outliers (Suspects). Median = The Truth.
+13,IQR vs. Z-Score,IQR Method: Robust against extreme values; best for dirty business data. Formula: Outlier < Q1 - 1.5*IQR or > Q3 + 1.5*IQR. Z-Score Method: Sensitive to extremes; best for normal distributions. Formula: Z = (Value - Mean) / Std Dev; flag if Z > 3 or Z < -3.
+14,Correlation Analysis,Metric: Pearson Correlation Coefficient (r). Dark Red = +1.0 (Perfect Positive). White = 0.0 (No Correlation). Dark Blue = -1.0 (Perfect Negative). Measures strength and direction of linear relationships.
+15,Correlation vs. Causation,"Golden Rule: Correlation ≠ Causation. A correlation is a clue, not a verdict. Always check for hidden/confounding variables. Example: Ice cream sales and shark attacks both rise with temperature."
+16,The So What Test,Translate data findings into business impact. Example 1: Mean churn increased 3% = We lost 1510 customers (equivalent to closing 11 retail stores). Example 2: Income data is right-skewed = Standard marketing will fail for 70% of base; need low-cost segment strategy.
+17,Executive Summary Architecture,Structure: 1. Problem Statement (core question). 2. Methodology (data cleaning overview). 3. Key Findings (strongest signals and predictors). 4. Recommendations (actionable next steps). Pro Tip: Use headline titles like 'Revenue Grew 19%' not just 'Data'.
+18,Visual Evidence for Stakeholders,Best Practices: Cut the noise. Highlight the insight. Remove 3D effects. Avoid cluttered pie charts; prefer clean bar charts that highlight key metrics.
+19,Portfolio Architecture,Resume = The Trailer. Portfolio = The Feature Film. 87% of hiring managers are more likely to interview candidates with portfolios.
+20,Project Strategy - Selecting Datasets,"Avoid: Titanic Dataset, Iris Flowers, Generic Housing Prices. Build: Sales Seasonality, Customer Segmentation, Risk Prediction. Principle: Don't use 'Hello World' datasets; build unique business-relevant projects."
+21,Portfolio Checklist,1. Narrative Structure: Problem to Insight. 2. Technical Evidence: Clean modular code. 3. Data Forensics: Handling missing values and outliers. 4. Business Impact: Quantified results. 5. README: Clear documentation for non-technical readers.
+22,Common Mistakes to Avoid,1. Jargon Overload. 2. The Black Box (No methodology). 3. Static Charts (Screenshots of code). 4. Ignoring Context.
+23,The Verdict,EDA is the diagnostic phase for data integrity. Translate Noise into Signal. Uncover the Truth. 'You are the translator between data and decision.'
+24,Conclusion,Master Data Analytics through hands-on practice. Experiment with unique solutions. Treat every outlier as a learning opportunity. Build a real-world portfolio showcasing analytical depth.
+25,Thank You,"Contact: +91 89330 06408 | decodelabs.tech@gmail.com | www.decodelabs.tech | Greater Lucknow, India"
